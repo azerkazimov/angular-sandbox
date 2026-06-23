@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-signin',
-  imports: [],
+  imports: [FormsModule],
   templateUrl: './signin.html',
   styleUrl: './signin.css',
 })

@@ -1,1 +1,12 @@
-<p>signin works!</p>
+<form #signinForm="ngForm" (ngSubmit)="onSubmit(signinForm)">
+    <fieldset>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+    </fieldset>
+    <fieldset>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+    </fieldset>
+
+    <button type="submit">Sign In</button>
+</form>
